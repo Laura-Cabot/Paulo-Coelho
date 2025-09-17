@@ -1,0 +1,55 @@
+.card {
+    background-color: var(--silver);
+    color: var(--onyx);
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.table {
+    background: transparent;
+    color: var(--onyx);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead th {
+    background: var(--onyx);
+    color: var(--white);
+    border-bottom: 2px solid var(--onyx);
+}
+
+.table tbody tr {
+    transition: background-color 0.3s ease;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+
+#vaciar.btn.btn-danger {
+    background-color: #dc3545;
+    color: #fff;
+    border-color: #dc3545;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+#vaciar.btn.btn-danger:hover {
+    background-color: #e9e2e3;
+    border-color: #bd2130;
+
+    color: red;
+}
+
+.btn-eliminar {
+    background-color: #dc3545;
+    color: #fff;
+    border-color: #dc3545;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+.btn-eliminar:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}

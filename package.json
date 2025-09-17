@@ -1,0 +1,18 @@
+{
+  "name": "paulo-coelho",
+  "version": "1.0.0",
+  "description": "Proyecto final de **E-commerce con JavaScript**, realizado como homenaje al escritor Paulo Coelho.  \r Este sitio web simula una librería online donde los usuarios pueden explorar libros, ver sus detalles, agregarlos al carrito y realizar una compra simulada.",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "live-server --port=5500"
+  },
+  "keywords": [],
+  "author": "Laura Cabot",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "live-server": "^1.2.2",
+    "sweetalert2": "^11.23.0"
+  }
+}

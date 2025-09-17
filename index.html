@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paulo Coelho</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <link rel="stylesheet" href="./styles/catalogo.css" />
+
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+
+    </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid d-flex align-items-center">
+        <a
+          class="navbar-brand fw-bold text-uppercase d-flex align-items-center"
+          href="index.html"
+        >
+          <i class="bi bi-book-half me-2"></i>
+          Paulo Coelho
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="#catalogo">Libros destacados</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#biografia">Biografía</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page/catalogo.html"
+                >Catálogo completo</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page/contacto.html">Contacto</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page/carrito.html">
+                🛒 Carrito
+                <span id="cart-count" class="badge bg-success">0</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section id="hero">
+      <div class="hero-content">
+        <h1>Paulo Coelho</h1>
+
+        <blockquote>
+          “Cuando quieres realmente una cosa, todo el universo conspira para
+          ayudarte a conseguirla.”
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="biografia" class="container my-5">
+      <h2>Biografía</h2>
+      <p>
+        Hablar de Paulo Coelho es hablar de uno de los escritores más leídos,
+        traducidos y comentados de la literatura contemporánea. Con más de 300
+        millones de ejemplares vendidos y presencia en más de 80 lenguas, su
+        nombre se ha convertido en sinónimo de espiritualidad, búsqueda personal
+        y esperanza. Obras como El alquimista han trascendido el plano literario
+        para instalarse en la cultura popular como símbolos de transformación y
+        destino.
+      </p>
+      <p>
+        Sin embargo, detrás del fenómeno editorial hay una vida marcada por
+        rebeldía, búsquedas artísticas y un constante desafío a las normas.
+        Paulo Coelho no solo escribió novelas: construyó un camino vital en el
+        que literatura y experiencia personal se funden en un mismo viaje.
+      </p>
+      <p>
+        Nacido en Río de Janeiro en 1947, Coelho tuvo una infancia y juventud
+        turbulentas. Sus padres, ambos abogados, no comprendían su inclinación
+        por las artes y la literatura, lo que llevó a que fuera internado en un
+        psiquiátrico a los 17 años. Esta experiencia, lejos de amedrentarlo,
+        sembró en él una profunda reflexión sobre la libertad y la autenticidad.
+      </p>
+      <p>
+        En los años 70, Coelho se sumergió en la contracultura, viajando por
+        Europa y Oriente, explorando diversas filosofías y religiones. Fue
+        durante este período que comenzó a escribir, aunque su carrera literaria
+        no despegó hasta la publicación de El alquimista en 1988. La novela, que
+        narra la travesía de un joven pastor en busca de un tesoro, se convirtió
+        en un éxito inmediato y catapultó a Coelho a la fama internacional.
+      </p>
+      <p>
+        Lo que distingue a Coelho es su capacidad para conectar con lectores de
+        todas las edades y culturas. Sus libros, cargados de simbolismo y
+        enseñanzas espirituales, invitan a la introspección y al
+        autoconocimiento. Temas como el destino, la fe, el amor y la superación
+        personal son recurrentes en su obra, resonando profundamente en un mundo
+        cada vez más complejo y fragmentado.
+      </p>
+      <p>
+        Además de su faceta como novelista, Coelho es un activo usuario de las
+        redes sociales, donde comparte reflexiones diarias y mantiene un diálogo
+        constante con sus seguidores. Su presencia en plataformas como Twitter e
+        Instagram le ha permitido llegar a nuevas generaciones, consolidando su
+        relevancia en la era digital.
+      </p>
+      <p>En resumen, Paulo Coelho no es solo un escritor: es un fenómeno</p>
+    </section>
+
+    <section id="catalogo" class="container my-5">
+      <h2>Libros destacados</h2>
+      <div id="lista-productos" class="grid"></div>
+      <div class="text-center mt-4">
+        <a href="page/catalogo.html" class="btn btn-outline-primary btn-lg">
+          Ver todos los libros
+        </a>
+      </div>
+    </section>
+
+    <section id="opiniones" class="container my-5">
+      <h2 class="text-center mb-4">Opiniones de lectores</h2>
+      <div class="row justify-content-center g-4">
+        <article class="col-md-3 col-sm-6">
+          <div class="opinion">
+            <img
+              src="https://i.pravatar.cc/80?img=31"
+              alt="Ana"
+              class="opinion-img"
+            />
+            <p>“El Alquimista cambió mi forma de ver la vida.”</p>
+            <span>– Ana, 32 años</span>
+          </div>
+        </article>
+
+        <article class="col-md-3 col-sm-6">
+          <div class="opinion">
+            <img
+              src="https://i.pravatar.cc/80?img=12"
+              alt="Martín"
+              class="opinion-img"
+            />
+            <p>“Cada libro suyo me deja una enseñanza nueva.”</p>
+            <span>– Martín, 27 años</span>
+          </div>
+        </article>
+
+        <article class="col-md-3 col-sm-6">
+          <div class="opinion">
+            <img
+              src="https://i.pravatar.cc/80?img=30"
+              alt="Lucía"
+              class="opinion-img"
+            />
+            <p>“Una prosa simple pero cargada de sabiduría.”</p>
+            <span>– Lucía, 41 años</span>
+          </div>
+        </article>
+
+        <article class="col-md-3 col-sm-6">
+          <div class="opinion">
+            <img
+              src="https://i.pravatar.cc/80?img=13"
+              alt="Carlos"
+              class="opinion-img"
+            />
+            <p>“Siempre me deja reflexionando días después de leer.”</p>
+            <span>– Carlos, 29 años</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+      <div class="container">
+        <div class="row text-center text-md-start">
+          <div class="col-md-4 mb-3">
+            <h5>Contacto</h5>
+            <p class="mb-1"><i class="bi bi-telephone"></i> +54 11 1234-5678</p>
+            <p><i class="bi bi-envelope"></i> contacto@paulocoelho.com</p>
+          </div>
+
+          <div class="col-md-4 mb-3 text-center">
+            <h5>Seguinos</h5>
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              class="text-white me-3"
+            >
+              <i class="bi bi-facebook" style="font-size: 1.5rem"></i>
+            </a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              class="text-white me-3"
+            >
+              <i class="bi bi-instagram" style="font-size: 1.5rem"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" class="text-white">
+              <i class="bi bi-twitter-x" style="font-size: 1.5rem"></i>
+            </a>
+          </div>
+
+          <div class="col-md-4 mb-3 text-md-end text-center">
+            <h5>Autoría</h5>
+            <p class="mb-0">
+              Sitio desarrollado por <strong>Laura Cabot</strong>
+            </p>
+            <p class="mb-0">&copy; 2025 – Todos los derechos reservados.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      href="./page/evento.html"
+      class="btn-cafe-float position-fixed bottom-0 end-0 m-3 d-lg-none shadow"
+    >
+      <i class="bi bi-cup-hot"></i>
+    </a>
+
+    <a href="./page/evento.html" class="tab-lateral">Café Literario</a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./src/contacto.js"></script>
+    <script src="./src/alerts.js"></script>
+    <script src="./src/app.js"></script>
+  </body>
+</html>

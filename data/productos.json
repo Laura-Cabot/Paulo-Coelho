@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "titulo": "El Alquimista",
+    "detalle": "Una obra maestra sobre la búsqueda de los sueños y el autodescubrimiento.",
+    "descripcion": "“El Alquimista” narra la historia de Santiago, un joven pastor andaluz que emprende un viaje en busca de un tesoro escondido en las pirámides de Egipto. En su camino descubre la importancia de escuchar a su corazón, interpretar las señales de la vida y, sobre todo, seguir los propios sueños. Con más de 65 millones de ejemplares vendidos, esta obra es considerada una de las novelas más influyentes de nuestro tiempo.",
+    "precio": 30000,
+    "imagen": "../assets/img-libros/alquimista.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Brida",
+    "detalle": "Una joven irlandesa en busca de la sabiduría espiritual.",
+    "descripcion": "“Brida” cuenta la historia de una joven irlandesa en búsqueda de sabiduría, magia y de su lugar en el mundo. En su camino, conoce a dos maestros: un mago que le enseña a superar el miedo y a confiar en los misterios de la vida, y una bruja que la guía en la celebración de lo sagrado femenino. A través de esta iniciación, Brida descubre que la espiritualidad es un camino de amor y que encontrar su “otra mitad” es parte esencial de su viaje. La novela combina elementos de magia, misticismo y autoconocimiento, invitando al lector a reflexionar sobre la búsqueda personal de sentido y conexión con el universo.",
+    "precio": 32000,
+    "imagen": "../assets/img-libros/brida.webp"
+  },
+  {
+    "id": 3,
+    "titulo": "Verónika decide morir",
+    "detalle": "Una joven enfrenta la vida y la muerte en un psiquiátrico.",
+    "descripcion": "“Verónika decide morir” narra la historia de una joven que, tras un intento de suicidio fallido, despierta en un hospital psiquiátrico. Allí descubre que tiene solo unos días de vida debido a un daño irreversible en su corazón. A lo largo de su estancia, Verónika se enfrenta a sus miedos, cuestiona las normas sociales y redescubre el valor de la vida y la libertad. La novela explora temas profundos como la locura, la conformidad social y la búsqueda del verdadero sentido de la existencia, invitando al lector a reflexionar sobre la importancia de vivir plenamente y abrazar la autenticidad.",
+    "precio": 31000,
+    "imagen": "../assets/img-libros/veronika.webp"
+  },
+  {
+    "id": 4,
+    "titulo": "El Demonio y la Señorita Prym",
+    "detalle": "Un pueblo entero enfrenta la tentación del mal..",
+    "descripcion": "“El Demonio y la Señorita Prym” es una novela que explora la naturaleza del bien y el mal a través de la historia de un pequeño pueblo que se ve enfrentado a una tentación moral. Un extraño llega al pueblo con una oferta: oro a cambio de que los habitantes cometan un asesinato. A medida que los residentes luchan con la decisión, se revelan sus verdaderos caracteres y se cuestionan sus valores. La novela plantea profundas reflexiones sobre la dualidad humana, la corrupción y la redención, invitando al lector a considerar cómo las circunstancias pueden influir en las elecciones éticas y morales.",
+    "precio": 30000,
+    "imagen": "../assets/img-libros/demonio-prym.jpg"
+  },
+  {
+    "id": 5,
+    "titulo": "Once minutos",
+    "detalle": "Explora la sexualidad y el amor, mostrando la búsqueda del equilibrio entre cuerpo y alma.",
+    "descripcion": "“Once minutos” narra la historia de María, una joven brasileña que, en busca de una vida mejor, se muda a Suiza y termina trabajando como prostituta. A través de su experiencia, María explora los límites entre el placer físico y el amor verdadero, enfrentándose a sus propios prejuicios y deseos. La novela aborda temas como la sexualidad, la libertad personal y la búsqueda del equilibrio entre el cuerpo y el alma. A medida que María descubre su propia identidad y poder, la historia invita al lector a reflexionar sobre las complejidades del amor y la autoaceptación.",
+    "precio": 36000,
+    "imagen": "../assets/img-libros/once-minutos.webp"
+  },
+  {
+    "id": 6,
+    "titulo": "La Bruja de Portobello",
+    "detalle": "La historia de Athena, una mujer misteriosa en busca de su verdad.",
+    "descripcion": "“La Bruja de Portobello” cuenta la historia de Athena, una mujer enigmática y carismática que busca su propia verdad y espiritualidad. A través de una narrativa en múltiples voces, la novela revela cómo Athena influye en las vidas de quienes la rodean, desafiando las convenciones sociales y religiosas. La historia explora temas como la identidad, la fe y el poder transformador del amor y la aceptación. A medida que los personajes comparten sus perspectivas sobre Athena, el lector es invitado a reflexionar sobre la naturaleza de la espiritualidad y la búsqueda personal de sentido.",
+    "precio": 34000,
+    "imagen": "../assets/img-libros/bruja-portobello.webp"
+  },
+  {
+    "id": 7,
+    "titulo": "El manuscrito encontrado en Accra",
+    "detalle": "Una obra filosófica y poética sobre valores universales: amor, miedo, soledad, cambio.",
+    "descripcion": "“El manuscrito encontrado en Accra” es una obra que presenta una serie de reflexiones filosóficas y poéticas sobre la vida, el amor, el miedo, la soledad y el cambio. Ambientada en Jerusalén del siglo XI, la novela se desarrolla a través de un manuscrito descubierto en la ciudad de Accra, que contiene enseñanzas de un sabio conocido como el Copta. A lo largo del libro, se abordan temas universales que invitan al lector a reflexionar sobre su propia existencia y las decisiones que toma en la vida. La obra destaca por su estilo lírico y su capacidad para transmitir sabiduría atemporal a través de relatos y metáforas.",
+    "precio": 33000,
+    "imagen": "../assets/img-libros/accra.jpg"
+  },
+  {
+    "id": 8,
+    "titulo": "Adulterio",
+    "detalle": "Una mujer en Suiza busca sentido en medio de la rutina.",
+    "descripcion": "“Adulterio” narra la historia de Linda, una mujer de 31 años que vive en Suiza y aparentemente lo tiene todo: un buen trabajo, una familia amorosa y una vida cómoda. Sin embargo, a pesar de estas apariencias, Linda se siente atrapada en la rutina y experimenta un profundo vacío existencial. En su búsqueda de sentido y autenticidad, Linda se embarca en una aventura extramarital que la lleva a cuestionar sus valores, su identidad y el propósito de su vida. La novela explora temas como la insatisfacción personal, la búsqueda de la felicidad y la importancia de vivir con pasión y autenticidad.",
+    "precio": 37000,
+    "imagen": "../assets/img-libros/adulterio.jpg"
+  },
+  {
+    "id": 9,
+    "titulo": "Hippie",
+    "detalle": "Una novela autobiográfica que retrata la búsqueda de libertad en plena contracultura hippie.",
+    "descripcion": "“Hippie” es una novela autobiográfica que narra las aventuras de un joven llamado Paulo, quien en los años 70 decide emprender un viaje por Europa en busca de libertad, amor y autodescubrimiento. A través de sus experiencias, Paulo se sumerge en la contracultura hippie, explorando temas como la paz, la espiritualidad y la conexión con la naturaleza. La historia refleja el espíritu de una generación que desafió las normas establecidas y buscó un estilo de vida alternativo. A medida que Paulo recorre diferentes países y conoce a diversas personas, la novela invita al lector a reflexionar sobre la importancia de seguir los propios sueños y vivir con autenticidad.",
+    "precio": 38000,
+    "imagen": "../assets/img-libros/hippie.jpg"
+  },
+  {
+    "id": 10,
+    "titulo": "El Camino del Arquero",
+    "detalle": "Un maestro arquero enseña el arte de vivir a través de la práctica.",
+    "descripcion": "“El Camino del Arquero” es una obra que utiliza la práctica del tiro con arco como metáfora para explorar temas de disciplina, paciencia y propósito en la vida. A través de las enseñanzas de un maestro arquero, el libro invita al lector a reflexionar sobre su propio camino y las lecciones que se pueden aprender a través de la práctica y la dedicación. La obra combina elementos de ficción y autoayuda, ofreciendo una perspectiva única sobre el crecimiento personal y la búsqueda de la excelencia.",
+    "precio": 39000,
+    "imagen": "../assets/img-libros/arquero.jpg"
+  },
+  {
+    "id": 11,
+    "titulo": "El Peregrino de Compostela",
+    "detalle": "Un viaje espiritual por el Camino de Santiago.",
+    "descripcion": "“El Peregrino de Compostela” es una narración autobiográfica en la que Paulo Coelho relata su experiencia en el Camino de Santiago y su búsqueda espiritual. A través de su viaje, Coelho explora temas como la fe, la perseverancia y la conexión con lo divino. La obra invita al lector a reflexionar sobre su propio camino y las lecciones que se pueden aprender a través de la experiencia del peregrinaje. Con un estilo poético y reflexivo, el libro se convierte en una guía para aquellos que buscan un propósito más profundo en la vida.",
+    "precio": 35000,
+    "imagen": "../assets/img-libros/peregrino.jpg"
+  },
+  {
+    "id": 12,
+    "titulo": "Maktub",
+    "detalle": "Reflexiones breves sobre la vida y el destino. ",
+    "descripcion": "“Maktub” es una recopilación de reflexiones breves y profundas sobre la vida, el destino y la búsqueda de significado. Publicado en 1994, el libro reúne textos que Paulo Coelho escribió originalmente para un periódico brasileño. A través de estas breves narraciones y pensamientos, Coelho invita al lector a reflexionar sobre su propia existencia, las decisiones que toma y el impacto del destino en su vida. La obra destaca por su estilo poético y su capacidad para transmitir sabiduría a través de relatos sencillos pero profundos.",
+    "precio": 28000,
+    "imagen": "../assets/img-libros/maktub.jpg"
+  },
+  {
+    "id": 13,
+    "titulo": "Aleph",
+    "detalle": "Un viaje en tren por Rusia que se convierte en un viaje interior.",
+    "descripcion": "“Aleph” es una obra autobiográfica en la que Paulo Coelho narra su viaje en tren a través de Rusia, un viaje que se convierte en una profunda exploración interior. A lo largo del trayecto, Coelho reflexiona sobre temas como la reencarnación, la redención y la conexión con el universo. La novela combina elementos de ficción y realidad, invitando al lector a cuestionar sus propias creencias y a buscar un sentido más profundo en la vida. Con un estilo introspectivo y poético, “Aleph” se convierte en una invitación a la autoexploración y al crecimiento personal.",
+    "precio": 36000,
+    "imagen": "../assets/img-libros/aleph.jpg"
+  },
+  {
+    "id": 14,
+    "titulo": "La Quinta Montaña",
+    "detalle": "El profeta Elías enfrenta pruebas de fe en tiempos de guerra.",
+    "descripcion": "“La Quinta Montaña” es una novela inspirada en pasajes bíblicos que narra la historia del profeta Elías, quien enfrenta una serie de pruebas de fe y resistencia en tiempos de guerra y opresión. A través de su viaje, Elías aprende lecciones sobre la importancia de confiar en el destino y en la voluntad divina, incluso en los momentos más difíciles. La obra explora temas como la fe, la perseverancia y la transformación personal, invitando al lector a reflexionar sobre su propia relación con lo espiritual y la capacidad de superar adversidades.",
+    "precio": 34000,
+    "imagen": "../assets/img-libros/quinta-montana.jpg"
+  },
+  {
+    "id": 15,
+    "titulo": "El Zahir",
+    "detalle": "La obsesión de un hombre por su esposa desaparecida.",
+    "descripcion": "“El Zahir” narra la historia de un hombre que se obsesiona con la desaparición de su esposa, una famosa periodista. A medida que busca respuestas, se embarca en un viaje de autodescubrimiento y reflexión sobre el amor, la libertad y el sentido de las relaciones humanas. La novela explora cómo la obsesión puede llevar a la transformación personal y a la comprensión más profunda de uno mismo y de los demás. Con un estilo introspectivo y poético, “El Zahir” invita al lector a cuestionar sus propias percepciones sobre el amor y la conexión.",
+    "precio": 35000,
+    "imagen": "../assets/img-libros/zahir.webp"
+  },
+  {
+    "id": 16,
+    "titulo": "A orillas del río Piedra me senté y lloré",
+    "detalle": "Una mujer revive un amor de juventud con un trasfondo espiritual.",
+    "descripcion": "“A orillas del río Piedra me senté y lloré” es una novela que narra la historia de una mujer que, tras años de separación, se reencuentra con un amor de juventud. A lo largo de su viaje juntos, ambos exploran temas profundos como el amor, la fe y el poder de la entrega. La novela combina elementos de romance y espiritualidad, invitando al lector a reflexionar sobre la importancia de seguir el corazón y confiar en el destino. Con un estilo lírico y emotivo, la obra destaca por su capacidad para transmitir la belleza y complejidad del amor verdadero.",
+    "precio": 31000,
+    "imagen": "../assets/img-libros/rio-piedra.webp"
+  },
+  {
+    "id": 17,
+    "titulo": "La espía",
+    "detalle": "Una historia basada en la vida de Mata Hari. E.",
+    "descripcion": "“La espía” es una novela basada en la vida de Mata Hari, la famosa bailarina y espía que fue ejecutada durante la Primera Guerra Mundial. A través de una narrativa que combina hechos históricos con ficción, Paulo Coelho explora temas como la identidad, la percepción y la dualidad de la naturaleza humana. La obra invita al lector a reflexionar sobre cómo las apariencias pueden engañar y cómo cada persona tiene múltiples facetas que a menudo permanecen ocultas. Con un estilo evocador y profundo, “La espía” se convierte en una meditación sobre el poder de la verdad y la complejidad del ser humano.",
+    "precio": 30000,
+    "imagen": "../assets/img-libros/espia.jpg"
+  },
+  {
+    "id": 18,
+    "titulo": "El Monte Cinco",
+    "detalle": "Explora la resistencia, la obediencia y la misión espiritual.",
+    "descripcion": "“El Monte Cinco” es una novela que narra la historia del profeta Elías, quien enfrenta una serie de desafíos y pruebas en su misión espiritual. A través de su viaje, Elías aprende lecciones sobre la resistencia, la obediencia y la importancia de confiar en la voluntad divina. La obra explora temas como la fe, la perseverancia y la transformación personal, invitando al lector a reflexionar sobre su propia relación con lo espiritual y la capacidad de superar adversidades. Con un estilo evocador y profundo, “El Monte Cinco” se convierte en una meditación sobre el poder de la fe y la misión personal.",
+    "precio": 34000,
+    "imagen": "../assets/img-libros/monte-cinco.webp"
+  },
+  {
+    "id": 19,
+    "titulo": "El Don Supremo",
+    "detalle": "Una colección de pensamientos y enseñanzas sobre el amor incondicional y la conexión divina.",
+    "descripcion": "“El Don Supremo” es una colección de reflexiones y enseñanzas que exploran el amor incondicional y la conexión con lo divino. A través de una serie de pensamientos profundos, Paulo Coelho invita al lector a reflexionar sobre la naturaleza del amor, la espiritualidad y la importancia de vivir con autenticidad y propósito. La obra destaca por su estilo poético y su capacidad para transmitir sabiduría a través de relatos sencillos pero profundos, ofreciendo una guía para aquellos que buscan un sentido más profundo en la vida y en sus relaciones.",
+    "precio": 27000,
+    "imagen": "../assets/img-libros/supremo.jpg"
+  },
+  {
+    "id": 20,
+    "titulo": "El vencedor está solo",
+    "detalle": "Una crítica a la sociedad del lujo y la fama.",
+    "descripcion": "“El vencedor está solo” es una novela que ofrece una crítica mordaz a la sociedad contemporánea, centrada en el lujo, la fama y el poder. Ambientada en el Festival de Cine de Cannes, la historia sigue a un hombre que está dispuesto a hacer cualquier cosa para alcanzar el éxito y la notoriedad, incluso si eso significa sacrificar su moralidad y humanidad. A través de sus personajes y situaciones, Paulo Coelho explora temas como la superficialidad, la ambición desmedida y la búsqueda de sentido en un mundo obsesionado con las apariencias. La novela invita al lector a reflexionar sobre los verdaderos valores de la vida y el costo del éxito a cualquier precio.",
+    "precio": 390000,
+    "imagen": "../assets/img-libros/vencedor.webp"
+  }
+]

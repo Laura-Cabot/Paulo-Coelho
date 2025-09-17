@@ -1,0 +1,32 @@
+main.container {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+.card {
+    background-color: var(--silver);
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card .card-body {
+    padding: 2rem;
+}
+
+.form-control {
+    border-radius: 8px;
+}
+
+#contactForm .btn-primary {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--white);
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+#contactForm .btn-primary:hover {
+    background-color: var(--blue-munsell);
+    border-color: var(--blue-munsell);
+}

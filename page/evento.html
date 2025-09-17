@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Café Literario - Homenaje a Paulo Coelho</title>
+
+    <link rel="stylesheet" href="../styles/styles.css" />
+    <link rel="stylesheet" href="../styles/evento.css" />
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" type="image/png" href="../assets/favicon.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid d-flex align-items-center">
+        <a
+          class="navbar-brand fw-bold text-uppercase d-flex align-items-center"
+          href="../index.html"
+        >
+          <i class="bi bi-book-half me-2"></i>
+          Paulo Coelho
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html#catalogo"
+                >Libros destacados</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html#biografia">Biografía</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="catalogo.html">Catálogo completo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="carrito.html">
+                🛒 Carrito
+                <span id="cart-count" class="badge bg-success">0</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <header class="cafe-header text-center py-4">
+        <h1 class="fw-bold titulo-cafe">Café Literario</h1>
+        <p class="subtitulo-cafe">Homenaje a Paulo Coelho</p>
+      </header>
+
+      <section class="container my-5">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-md-6">
+            <img
+              src="../assets/cafe.jpg"
+              alt="Café de las Letras"
+              class="cafe-img"
+            />
+          </div>
+          <div class="col-12 col-md-6">
+            <h2>La historia del Café</h2>
+            <p>
+              El Café de las Letras ha sido punto de encuentro de escritores,
+              lectores y soñadores. Sus paredes guardan recitales poéticos,
+              debates apasionados y noches de inspiración. Es en este espacio
+              donde celebramos a Paulo Coelho, cuya obra transformó la manera de
+              entender la literatura espiritual y contemporánea.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="container my-5">
+        <div class="row align-items-center g-4 flex-md-row-reverse">
+          <div class="col-12 col-md-6">
+            <div class="ratio ratio-16x9">
+              <img
+                src="../assets/paulo.webp"
+                alt="Paulo Coelho"
+                class="img-fluid rounded shadow"
+              />
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <h2>Un autor que inspira</h2>
+            <p>
+              Paulo Coelho es admirado en todo el mundo por su capacidad de
+              transmitir mensajes universales a través de historias sencillas y
+              profundas. Su legado invita a reflexionar sobre la vida, los
+              sueños y la búsqueda personal.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="evento" class="container text-center my-5">
+        <h2 class="mb-3">Invitación al Homenaje</h2>
+        <p><strong>Fecha:</strong> 15 de Octubre, 2025</p>
+        <p><strong>Hora:</strong> 19:00 hs</p>
+        <p><strong>Lugar:</strong> Café de las Letras, Buenos Aires</p>
+
+        <p class="mt-4">
+          Te invitamos a compartir una velada literaria con lecturas de su obra,
+          música en vivo y la calidez del café que lo inspira todo.
+        </p>
+
+        <button id="btnEntradas" class="btn btn-primary btn-lg mt-3">
+          Reservar Entrada Gratis
+        </button>
+      </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+      <div class="container">
+        <div class="row text-center text-md-start">
+          <div class="col-md-4 mb-3">
+            <h5>Contacto</h5>
+            <p class="mb-1"><i class="bi bi-telephone"></i> +54 11 1234-5678</p>
+            <p><i class="bi bi-envelope"></i> contacto@paulocoelho.com</p>
+          </div>
+          <div class="col-md-4 mb-3 text-center">
+            <h5>Seguinos</h5>
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              class="text-white me-3"
+            >
+              <i class="bi bi-facebook" style="font-size: 1.5rem"></i>
+            </a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              class="text-white me-3"
+            >
+              <i class="bi bi-instagram" style="font-size: 1.5rem"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" class="text-white">
+              <i class="bi bi-twitter-x" style="font-size: 1.5rem"></i>
+            </a>
+          </div>
+          <div class="col-md-4 mb-3 text-md-end text-center">
+            <h5>Autoría</h5>
+            <p class="mb-0">
+              Sitio desarrollado por <strong>Laura Cabot</strong>
+            </p>
+            <p class="mb-0">&copy; 2025 – Todos los derechos reservados.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../src/app.js"></script>
+    <script src="../src/alerts.js"></script>
+    <script src="../src/evento.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
