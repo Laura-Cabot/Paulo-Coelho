@@ -75,8 +75,12 @@ Este proyecto es un sitio web de e-commerce sobre la obra de Paulo Coelho. Simul
 1.  Descargar o clonar el repositorio. Git clone https://gitahub.com/Laura-Cabot/Paulo-Coelho.git
 2.  Abrir la carpeta del proyecto en **Visual Studio Code**.
 3.  Utilizar la extensión **Live Server** para abrir `index.html`.
-4.  
----
+   
+-🌐 Despliegue en Netlify
+
+Puedes ver el sitio en vivo aquí:
+
+👉 https://68cb43abb53921f9add59037--paulo-coelho.netlify.app/
 
 ## ⚠️ Nota
 
